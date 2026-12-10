@@ -22,7 +22,6 @@
     heroTitle: 'Fix production bugs<br><em>without shipping a release</em>',
     heroLede: 'Orvix recompiles only the source files you changed, with the exact flags of your release build, diffs them function by function, and turns the changed functions into bytecode. A signed patch reaches the app in the field, where a register-based VM interprets it in place of the faulty functions.',
     dlStudio: 'Download Orvix Studio',
-    openConsole: 'Open the console',
     heroMeta: 'No machine code at runtime · No JIT · No writable code pages · Ed25519 signed · Bound to the build UUID',
     stageAria: 'Demo: a function is edited, translated to bytecode, signed and delivered, and the app in the field takes it over',
     p0: 'Rebuild and diff',
