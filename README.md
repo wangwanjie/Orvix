@@ -10,7 +10,7 @@
 
 **下载：[Orvix Studio 0.1.2（Apple silicon）](https://github.com/wangwanjie/Orvix/releases/download/v0.1.2/OrvixStudio-0.1.2.dmg)**
 
-[主页](https://orvix.vanjay.cn) · [控制台](https://dashboard.orvix.vanjay.cn) · [所有版本](https://github.com/wangwanjie/Orvix/releases) · [反馈问题](https://github.com/wangwanjie/Orvix/issues)
+[主页](https://orvix.vanjay.cn) · [所有版本](https://github.com/wangwanjie/Orvix/releases) · [反馈问题](https://github.com/wangwanjie/Orvix/issues)
 
 </div>
 

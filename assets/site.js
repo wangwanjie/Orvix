@@ -80,11 +80,8 @@
     dlDesc: 'Import release builds, list your changes, build patches and upload them. Requires macOS 14 or later on Apple silicon; notarized by Apple.',
     dlBtn: 'Download dmg',
     dlAll: 'All versions',
-    consoleT: 'Console',
-    consoleD: 'Manage apps, members and roles, review patches, configure rollout rules and watch load and crash metrics.',
     sdkT: 'Integrate the SDK',
-    sdkD: 'The client SDK ships as a prebuilt xcframework for CocoaPods and Swift Package Manager. Open an issue on GitHub to get access.',
-    footConsole: 'Console'
+    sdkD: 'The client SDK ships as a prebuilt xcframework for CocoaPods and Swift Package Manager. Open an issue on GitHub to get access.'
   };
 
   var nodes = document.querySelectorAll('[data-i18n]');
